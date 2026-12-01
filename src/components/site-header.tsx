@@ -1,5 +1,6 @@
 import { Link } from '@tanstack/react-router'
 import { Search } from 'lucide-react'
+import { ThemeToggle } from '~/components/theme-toggle'
 
 interface SiteHeaderProps {
   onOpenSearch: () => void
@@ -69,6 +70,8 @@ export function SiteHeader({ onOpenSearch }: SiteHeaderProps) {
               ⌘K
             </kbd>
           </button>
+
+          <ThemeToggle />
         </div>
       </div>
     </header>

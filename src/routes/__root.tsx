@@ -68,9 +68,14 @@ function RootLayout() {
   }, [searchOpen])
 
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <head>
         <HeadContent />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(){try{var t=localStorage.getItem('wardrobe:theme');var d=t?t==='dark':window.matchMedia('(prefers-color-scheme:dark)').matches;if(d)document.documentElement.classList.add('dark');}catch(e){}})();`,
+          }}
+        />
       </head>
       <body className="flex min-h-screen flex-col bg-[var(--color-paper)] text-[var(--color-ink)]">
         <SiteHeader onOpenSearch={() => setSearchOpen(true)} />

@@ -14,6 +14,18 @@
   --color-border-strong: #d4d4cf;
 }
 
+:root.dark {
+  --color-paper: #111110;
+  --color-surface: #181817;
+  --color-subtle: #222220;
+  --color-ink: #ededec;
+  --color-ink-muted: #a3a3a0;
+  --color-ink-faint: #787874;
+  --color-border: #272724;
+  --color-border-strong: #3a3a36;
+  color-scheme: dark;
+}
+
 @layer base {
   html {
     background-color: var(--color-paper);
@@ -31,8 +43,8 @@
   }
 
   ::selection {
-    background-color: #171717;
-    color: #fafaf9;
+    background-color: var(--color-ink);
+    color: var(--color-paper);
   }
 }
 
